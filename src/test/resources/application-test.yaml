@@ -1,0 +1,3 @@
+greencap:
+  encryption:
+    key: test-encryption-key-exactly-32ch
